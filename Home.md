@@ -32,6 +32,8 @@ KEY Content-Type VALUE application/json
 ### GET
 http://localhost:54871/api/Request?ZUMO-API-VERSION=2.0.0
 
+![Get localhost expected result](https://github.com/mjoniec/MarJonDemo/blob/master/localhostGetResult.png)
+
 ### POST LOCALHOST
 http://localhost:54871/api/Request?ZUMO-API-VERSION=2.0.0
 
