@@ -8,4 +8,4 @@ https://github.com/mjoniec/MarJonDemo/blob/master/README.md
 
 How to run and test:
 * Test on localhost as in instructions
-* Test on Azure - ask author for automatic deployment is not yet done, only manual deployment was performed, server is often down due to maintenance cost.
+* Test on Azure - ask author - automatic deployment is not yet done, only manual deployment was performed, server is mostly down due to maintenance cost.
