@@ -37,3 +37,7 @@ http://localhost:54871/api/Request?ZUMO-API-VERSION=2.0.0
 
 ### POST AZURE
 https://marcinjoniecxmltest.azurewebsites.net/api/Request?ZUMO-API-VERSION=2.0.0
+
+
+
+![POST Azure result printscreen](https://github.com/mjoniec/MarJonDemo/blob/master/azureDbAfterSuccessfulPost.png)
