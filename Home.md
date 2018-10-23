@@ -1,5 +1,5 @@
 MarJonDemo - project presenting coding abilities of the author
-Total man hours spent: **16**
+* Total man hours spent: **16**
 
 This project does not serve any business purpose yet. Eg.: It is not an invoice PDF importer into DB model with automatic bank account verification. It is on initial stage of putting 8 "hello word" applications, each for different aspect of solution, together to create a foundation for a solution.
 
