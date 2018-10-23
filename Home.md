@@ -10,10 +10,10 @@ How to run and test:
 * Test on localhost as in instructions
 * Test on Azure - ask author - automatic deployment is not yet done, only manual deployment was performed, server is mostly down due to maintenance cost.
 
-Postman:
+### Postman:
 Before test turn SSL certificate verification OFF
 
-HEADERS
+### HEADERS
 KEY Content-Type VALUE application/json
 
 BODY FOR POST
@@ -29,11 +29,11 @@ BODY FOR POST
 	]
 }
 
-GET
+### GET
 http://localhost:54871/api/Request?ZUMO-API-VERSION=2.0.0
 
-POST LOCALHOST
+### POST LOCALHOST
 http://localhost:54871/api/Request?ZUMO-API-VERSION=2.0.0
 
-POST AZURE
+### POST AZURE
 https://marcinjoniecxmltest.azurewebsites.net/api/Request?ZUMO-API-VERSION=2.0.0
