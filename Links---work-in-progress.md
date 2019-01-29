@@ -1,6 +1,15 @@
 Service - Service communication 
 
+MQTT used for internal communication
+
 https://www.rabbitmq.com/tutorials/tutorial-one-dotnet.html  
+Client
+https://github.com/chkr1011/MQTTnet/wiki/Client
+
+What mqtt lib select and why
+https://blog.autsoft.hu/choosing-an-mqtt-broker-for-your-iot-project/  
+
+https://devenv.pl/mqtt-protokol-transmisji-danych-dla-iot/  
 
 -------------------- 
 Service - Client communication 
@@ -32,12 +41,7 @@ https://www.wintellect.com/creating-a-daemon-with-net-core-part-2/
 vs project template
 https://docs.microsoft.com/en-us/aspnet/core/fundamentals/host/generic-host?view=aspnetcore-2.2
 
-MQTT
 
-https://github.com/chkr1011/MQTTnet/wiki/Client
-
-https://blog.autsoft.hu/choosing-an-mqtt-broker-for-your-iot-project/  
-https://devenv.pl/mqtt-protokol-transmisji-danych-dla-iot/  
 
 
 do almanachu/git readme
