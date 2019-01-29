@@ -1,3 +1,12 @@
+### SOA
+
+Main article 
+https://docs.microsoft.com/en-us/dotnet/standard/microservices-architecture/multi-container-microservice-net-applications/microservice-application-design#application-specifications
+
+Circle - clean architecure
+https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html  
+
+-------------------- 
 ### Service - Service communication 
 
 MQTT used for internal communication
@@ -45,14 +54,3 @@ https://blog.autsoft.hu/choosing-an-mqtt-broker-for-your-iot-project/
 
 2 queues for 2 way communication
 https://docs.microsoft.com/pl-pl/dotnet/standard/microservices-architecture/multi-container-microservice-net-applications/rabbitmq-event-bus-development-test-environment
-
--------------------- 
-
-
-
-Main article 
-https://docs.microsoft.com/en-us/dotnet/standard/microservices-architecture/multi-container-microservice-net-applications/microservice-application-design#application-specifications
-
-
-Circle - clean architecure
-https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html  
