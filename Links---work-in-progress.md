@@ -1,12 +1,12 @@
 ### Service - Service communication 
 
-**MQTT **used for internal communication
+MQTT used for internal communication
 
 Client | https://github.com/chkr1011/MQTTnet/wiki/Client
 What mqtt lib select and why | https://blog.autsoft.hu/choosing-an-mqtt-broker-for-your-iot-project/  
 
 -------------------- 
-Service - Client communication 
+### Service - Client communication 
 
 API Gateway
 api bff     
@@ -16,13 +16,13 @@ http and WebSockets for client communication
 https://stackoverflow.com/questions/46069921/is-there-a-difference-between-api-gateway-pattern-and-bff  
 
 -------------------- 
-Service - External API communication
+### Service - External API communication
 
 HTTP Client Factory
 https://www.talkingdotnet.com/3-ways-to-use-httpclientfactory-in-asp-net-core-2-1/
 
 -------------------- 
-Core Generic host 
+### Core Generic host 
 
 await response - long running process 
 https://farazdagi.com/2014/rest-and-long-running-jobs/
