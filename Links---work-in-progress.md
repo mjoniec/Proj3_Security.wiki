@@ -13,6 +13,7 @@ MQTT used for internal communication
 
 Client | https://github.com/chkr1011/MQTTnet/wiki/Client
 What mqtt lib select and why | https://blog.autsoft.hu/choosing-an-mqtt-broker-for-your-iot-project/  
+do almanachu/git readme, hive nie jest darmowy, rabbit potrzebuje plugin i instalacje
 
 -------------------- 
 ### Service - Client communication 
@@ -45,11 +46,6 @@ vs project template
 https://docs.microsoft.com/en-us/aspnet/core/fundamentals/host/generic-host?view=aspnetcore-2.2
 
 
-
-
-do almanachu/git readme
-- dlaczego ten MQTT a inne nie, hive nie jest darmowy, rabbit potrzebuje plugin i instalacje
-https://blog.autsoft.hu/choosing-an-mqtt-broker-for-your-iot-project/
 
 
 2 queues for 2 way communication
