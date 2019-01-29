@@ -28,20 +28,24 @@ https://blog.autsoft.hu/choosing-an-mqtt-broker-for-your-iot-project/
 https://docs.microsoft.com/pl-pl/dotnet/standard/microservices-architecture/multi-container-microservice-net-applications/rabbitmq-event-bus-development-test-environment
 
 -------------------- 
-
 Internal service communication 
+
 https://www.rabbitmq.com/tutorials/tutorial-one-dotnet.html  
 
+-------------------- 
+Service - Client communication 
 
-Client - service communication - API Gateway
+API Gateway
 api bff     
 amqp
 CQRS  
 http and WebSockets for client communication  
 https://stackoverflow.com/questions/46069921/is-there-a-difference-between-api-gateway-pattern-and-bff  
 
+-------------------- 
+External API communication
 
-External API communication - HTTP Client Factory
+HTTP Client Factory
 https://www.talkingdotnet.com/3-ways-to-use-httpclientfactory-in-asp-net-core-2-1/
 
 
