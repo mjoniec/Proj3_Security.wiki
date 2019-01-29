@@ -2,7 +2,6 @@ Service - Service communication
 
 MQTT used for internal communication
 
-https://www.rabbitmq.com/tutorials/tutorial-one-dotnet.html  
 Client
 https://github.com/chkr1011/MQTTnet/wiki/Client
 
