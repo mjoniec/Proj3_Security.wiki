@@ -1,13 +1,9 @@
 ### Service - Service communication 
 
-MQTT used for internal communication
+**MQTT **used for internal communication
 
-Client
-https://github.com/chkr1011/MQTTnet/wiki/Client
-
-What mqtt lib select and why
-https://blog.autsoft.hu/choosing-an-mqtt-broker-for-your-iot-project/  
-
+Client | https://github.com/chkr1011/MQTTnet/wiki/Client
+What mqtt lib select and why | https://blog.autsoft.hu/choosing-an-mqtt-broker-for-your-iot-project/  
 
 -------------------- 
 Service - Client communication 
