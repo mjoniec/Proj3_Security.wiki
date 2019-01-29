@@ -12,8 +12,10 @@ https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html
 MQTT used for internal communication
 
 Client | https://github.com/chkr1011/MQTTnet/wiki/Client
-What mqtt lib select and why | https://blog.autsoft.hu/choosing-an-mqtt-broker-for-your-iot-project/  
-do almanachu/git readme, hive nie jest darmowy, rabbit potrzebuje plugin i instalacje
+
+What mqtt lib select and why, do almanachu/git readme, hive nie jest darmowy, rabbit potrzebuje plugin i instalacje | 
+https://blog.autsoft.hu/choosing-an-mqtt-broker-for-your-iot-project/  
+
 
 -------------------- 
 ### Service - Client communication 
