@@ -8,7 +8,6 @@ https://github.com/chkr1011/MQTTnet/wiki/Client
 What mqtt lib select and why
 https://blog.autsoft.hu/choosing-an-mqtt-broker-for-your-iot-project/  
 
-https://devenv.pl/mqtt-protokol-transmisji-danych-dla-iot/  
 
 -------------------- 
 Service - Client communication 
