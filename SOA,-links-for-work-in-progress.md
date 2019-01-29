@@ -52,6 +52,8 @@ await response - long running process
 https://farazdagi.com/2014/rest-and-long-running-jobs/
 https://stackoverflow.com/questions/33009721/long-running-rest-api-with-queues
 
+https://martinfowler.com/articles/richardsonMaturityModel.html
+
 
 
 
