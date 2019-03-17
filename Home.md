@@ -1,15 +1,5 @@
 prices api provider - australlian dollar
-https://coderanch.com/t/668544/java/extract-latest-gold-price-json
 https://www.quandl.com/api/v3/datasets/WGC/GOLD_DAILY_AUD.json 
-
-https://goldprice.org/
-
-
-------------------
-daily update od breton woods 1971 
-wykres ceny dolara a zlota i timeline
-vanilla JS charts
-https://github.com/d3/d3/wiki/Gallery  
 
 ------------------
 dolar australlian to usa - daily exchange rates - use another api or db?
