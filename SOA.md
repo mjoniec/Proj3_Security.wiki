@@ -6,54 +6,40 @@ https://docs.microsoft.com/en-us/dotnet/standard/microservices-architecture/mult
 Circle - clean architecure
 https://blog.cleancoder.com/uncle-bob/2012/08/13/the-clean-architecture.html
 
--------------------- 
-### Core Generic host 
+Api maturity
+https://martinfowler.com/articles/richardsonMaturityModel.html
 
-Create Backend as multiple Services - but not all of them web or api 
+-------------------- 
+### Core Generic Host 
+- for non REST API Services types 
+- mqtt server 
+- ext api client 
+
 https://www.wintellect.com/creating-a-daemon-with-net-core-part-1/  
 https://www.wintellect.com/creating-a-daemon-with-net-core-part-2/
+https://docs.microsoft.com/en-us/aspnet/core/fundamentals/host/generic-host?view=aspnetcore-2.2
 
 -------------------- 
-### Service - Service communication 
+### MQTT 
 
-MQTT used for internal communication
+used for internal Service - Service communication 
 
 Client | https://github.com/chkr1011/MQTTnet/wiki/Client
 
-What mqtt lib select and why, do almanachu/git readme, hive nie jest darmowy, rabbit potrzebuje plugin i instalacje | 
-https://blog.autsoft.hu/choosing-an-mqtt-broker-for-your-iot-project/  
+What mqtt lib selected and why
+- hive not free
+- rabbit requires plugin and installation on host 
+- more info at https://blog.autsoft.hu/choosing-an-mqtt-broker-for-your-iot-project/  
 
-2 queues for 2 way communication |
-https://docs.microsoft.com/pl-pl/dotnet/standard/microservices-architecture/multi-container-microservice-net-applications/rabbitmq-event-bus-development-test-environment
-
--------------------- 
-### Service - Client communication 
-
-API Gateway
-api bff     
-amqp
-CQRS  
-http and WebSockets for client communication  
-https://stackoverflow.com/questions/46069921/is-there-a-difference-between-api-gateway-pattern-and-bff  
+2 topics separate for requests and responses
 
 -------------------- 
-### Service - External API communication
+### Local Service - External API 
 
 HTTP Client Factory
 https://www.talkingdotnet.com/3-ways-to-use-httpclientfactory-in-asp-net-core-2-1/
 
 -------------------- 
-### Remainings TODO
-
-vs project template
-https://docs.microsoft.com/en-us/aspnet/core/fundamentals/host/generic-host?view=aspnetcore-2.2
-
 await response - long running process 
 https://farazdagi.com/2014/rest-and-long-running-jobs/
-https://stackoverflow.com/questions/33009721/long-running-rest-api-with-queues
-
-https://martinfowler.com/articles/richardsonMaturityModel.html
-
-
-
 
