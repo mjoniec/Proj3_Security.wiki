@@ -17,8 +17,3 @@ dolar australlian to usa - daily exchange rates - use another api or db?
 
 https://www.codeproject.com/Questions/328348/How-to-fetch-Todays-Gold-rates-in-my-windows-appli
 https://www.quora.com/What-is-a-good-free-API-for-getting-the-current-price-of-gold
-
-sth in python? / sth eg: take json with currency exchange rates - parse and reform for usd-cad, and others, could be into nosql or sth
-
-https://www.youtube.com/watch?v=dUdGcogYkss&list=WL&t=1277s&index=10
-serwis na paraller thread
