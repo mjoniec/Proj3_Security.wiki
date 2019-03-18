@@ -41,6 +41,7 @@ https://www.talkingdotnet.com/3-ways-to-use-httpclientfactory-in-asp-net-core-2-
 
 --------------------
 await response - long running process 
+
 https://farazdagi.com/2014/rest-and-long-running-jobs/
 https://docs.microsoft.com/pl-pl/aspnet/core/web-api/action-return-types?view=aspnetcore-2.2#iactionresult-type
 
