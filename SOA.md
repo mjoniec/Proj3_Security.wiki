@@ -33,15 +33,17 @@ What mqtt lib selected and why
 
 2 topics separate for requests and responses
 
--------------------- 
+--------------------
 ### Local Service - External API 
 
 HTTP Client Factory
 https://www.talkingdotnet.com/3-ways-to-use-httpclientfactory-in-asp-net-core-2-1/
 
--------------------- 
+--------------------
 await response - long running process 
 https://farazdagi.com/2014/rest-and-long-running-jobs/
 https://docs.microsoft.com/pl-pl/aspnet/core/web-api/action-return-types?view=aspnetcore-2.2#iactionresult-type
 
-
+--------------------
+prices api provider - 50 calls limit?
+https://www.quandl.com/api/v3/datasets/WGC/GOLD_DAILY_AUD.json 
