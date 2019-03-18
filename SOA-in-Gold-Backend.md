@@ -1,4 +1,4 @@
-### SOA
+### SOA general
 
 Main article 
 https://docs.microsoft.com/en-us/dotnet/standard/microservices-architecture/multi-container-microservice-net-applications/microservice-application-design#application-specifications
