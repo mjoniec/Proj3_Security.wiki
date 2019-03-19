@@ -10,7 +10,7 @@ Api maturity
 https://martinfowler.com/articles/richardsonMaturityModel.html
 
 -------------------- 
-### Core Generic Host 
+### Core General Host 
 - for non REST API Services types 
 - mqtt server 
 - ext api client 
