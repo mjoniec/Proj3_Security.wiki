@@ -1,4 +1,4 @@
-*What SOA provides?*
+What SOA provides?
 1. Ability to upgrade or replace modules independently, without the need to change the rest of the solution.
 1. Ability to have partial functionality of the solution already working and deployable to production (gold prices in usd) while additional functionality is development (currency exchange rates)
 1. Clearer separation of dependancies, no need to install npm for backend services or import http api libraties for mqtt server project.
@@ -28,3 +28,13 @@ Why separate solutions for backend and frontend?
 --------------------------------------------------------
 Why .NET Core instead of .NET?
 * linux and mobile compatibility
+
+--------------------------------------------------------
+What would I change if I had a year:
+* change frontend for some solid SPA
+* currency exchange data
+* use auto generating interface implementation for repositories - never done it in .net, once in Java Spring
+* (unrelated to solution) change icon for vs project custom host- vs extension https://docs.microsoft.com/en-us/aspnet/core/fundamentals/host/generic-host?view=aspnetcore-2.2
+
+
+
