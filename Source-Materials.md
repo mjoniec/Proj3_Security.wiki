@@ -11,9 +11,7 @@ https://martinfowler.com/articles/richardsonMaturityModel.html
 
 -------------------- 
 ### Core General Host 
-- for non REST API Services types 
-- mqtt server 
-- ext api client 
+mqtt server for non REST API Services types 
 
 https://www.wintellect.com/creating-a-daemon-with-net-core-part-1/  
 https://www.wintellect.com/creating-a-daemon-with-net-core-part-2/
