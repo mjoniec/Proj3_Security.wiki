@@ -21,17 +21,8 @@ https://docs.microsoft.com/en-us/aspnet/core/fundamentals/host/generic-host?view
 
 -------------------- 
 ### MQTT 
-
-used for internal Service - Service communication 
-
 Client | https://github.com/chkr1011/MQTTnet/wiki/Client
-
-What mqtt lib selected and why
-- hive not free
-- rabbit requires plugin and installation on host 
-- more info at https://blog.autsoft.hu/choosing-an-mqtt-broker-for-your-iot-project/  
-
-2 topics separate for requests and responses
+What mqtt | https://blog.autsoft.hu/choosing-an-mqtt-broker-for-your-iot-project/  
 
 --------------------
 ### Local Service as a Client for External API - HTTP Client Factory
