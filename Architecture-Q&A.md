@@ -5,14 +5,26 @@
 
 --------------------------------------------------------
 Why MQTT?
-
-
+* communication protocol designed for internal Service - Service communication, not aimed to human factor
+* awaiting response is easier to handle asynchronously - 2 separate topics for requests and responses
+* lighter (custom) service host type than core API for REST enforces
 
 --------------------------------------------------------
-Why this MQTT ?
-
+Why this MQTT? (.net core project with nuget dependencies)?
 * hive not free
 * rabbit requires plugin and installation on host (erlang), has issues with QoS2 (duplicate messages)
-* having server implementation in solution gives more control on what functionality should be implemented, and on possible bugtracking through logging 
+* having server implementation in solution (rather than 3rd party) gives more control on what functionality should be implemented, and on possible bugtracking through logging 
 
 --------------------------------------------------------
+Alternatives to MQTT?
+* Azure service bus
+* stay with rest for every service - easier implementation and maintenance (health check through every service)
+
+--------------------------------------------------------
+Why separate solutions for backend and frontend?
+* node dependency on host 
+* heavy number of packages for Angular
+
+--------------------------------------------------------
+Why .NET Core instead of .NET?
+* linux and mobile compatibility
