@@ -19,8 +19,9 @@ https://docs.microsoft.com/en-us/aspnet/core/fundamentals/host/generic-host?view
 
 -------------------- 
 ### MQTT 
-Client | https://github.com/chkr1011/MQTTnet/wiki/Client
-What mqtt | https://blog.autsoft.hu/choosing-an-mqtt-broker-for-your-iot-project/  
+Client | https://github.com/chkr1011/MQTTnet/wiki/Client 
+
+What mqtt | https://blog.autsoft.hu/choosing-an-mqtt-broker-for-your-iot-project/ 
 
 --------------------
 ### Local Service as a Client for External API - HTTP Client Factory
