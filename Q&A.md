@@ -27,7 +27,10 @@ Why separate solutions for backend and frontend?
 
 --------------------------------------------------------
 Why .NET Core instead of .NET?
-* linux and mobile compatibility
+* should be a defauld choice if no specific reason exists to use ASP Framework
+* nuget and modularity better suited for SOA
+* better Cloud integration
+* better configuration for multiple environments
 
 --------------------------------------------------------
 What would I change if I had a year:
