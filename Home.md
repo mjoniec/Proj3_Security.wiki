@@ -9,4 +9,4 @@ while providing **useful functionality** - history of gold prices stacked with s
 
 Despite this being an academic project I tried to "simulate" **real client business needs** whenever possible. Examples:
 * It would make sence to introduce MQTT or some other way of internal server to server communication for a variety of reasons, some of which client would accept (performance, independend async responses). 
-* However designing SOA architecture to abstract away only 2 external API calls was not something that reasonaby should be proposed. Addidional development time paired with more complex design and and maintenance is **not something a real client would agree to** in terms of cost to value. 
+* However designing SOA architecture to abstract away only 2 external API calls is not something that reasonaby should be proposed. Addidional development time paired with more complex design and harder maintenance is **not something a real client would agree to** in terms of cost to value. 
