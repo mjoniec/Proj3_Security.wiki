@@ -23,7 +23,7 @@ Why this MQTT? (.net core project with nuget dependencies)?
 --------------------------------------------------------
 Alternatives to MQTT?
 * Azure service bus
-* stay with rest for every service - easier implementation and maintenance (health check through every service)
+* stay with rest for every service - easier implementation and maintenance
 
 --------------------------------------------------------
 Why separate solutions for backend and frontend?
