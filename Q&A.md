@@ -10,7 +10,7 @@ Why MQTT?
 * async data flow is easier to handle, no need to wait for all services to complete
 * lighter (custom) service host type than core API for REST enforces
 * Event driven - "client wants data", services handle this event
-* multiple services ()subscribers for gold price, stock price, db backup source) handle one client (request)
+* multiple services (**subscribers**) for gold price, stock price, db backup source) handle one client (**publisher**)
 
 
 
