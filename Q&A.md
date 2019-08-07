@@ -5,9 +5,14 @@ What SOA provides?
 
 --------------------------------------------------------
 Why MQTT?
-* communication protocol designed for internal Service - Service communication, not aimed to human factor
-* awaiting response is easier to handle asynchronously - 2 separate topics for requests and responses
+* communication protocol designed for internal Service - Service communication
+* sender is not burdened with separately routing request to each service
+* async data flow is easier to handle, no need to wait for all services to complete
 * lighter (custom) service host type than core API for REST enforces
+* Event driven - "client wants data", services handle this event
+* multiple services ()subscribers for gold price, stock price, db backup source) handle one client (request)
+
+
 
 --------------------------------------------------------
 Why this MQTT? (.net core project with nuget dependencies)?
