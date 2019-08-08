@@ -1,4 +1,4 @@
-This project business value is presenting the history of gold prices stacked with stock exchange rates for currencies. 
+This project **business value** is presenting the history of gold prices stacked with stock exchange rates for currencies. 
 The purpose of this project was to **learn and practice**:
 * SOA
 * ASP .NET Core
