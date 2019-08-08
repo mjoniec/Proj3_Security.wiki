@@ -1,11 +1,10 @@
+This project business value is presenting the history of gold prices stacked with stock exchange rates for currencies. 
 The purpose of this project was to **learn and practice**:
 * SOA
 * ASP .NET Core
 * Azure: configuration, deployment, hosting
 * JS and Angular
 * MQTT
-
-while providing **useful functionality** - history of gold prices stacked with stock exchange rates for currencies.
 
 Despite this being an academic project I tried to "simulate" **real client business needs** whenever possible. Examples:
 * It would make sence to introduce MQTT or some other way of internal server to server communication for a variety of reasons, some of which client would accept (performance, independend async responses). 
