@@ -11,7 +11,7 @@ Why MQTT?
 * lighter (custom) service host type than core API for REST enforces
 * Event driven - "client wants data", services handle this event
 * multiple services (**subscribers**) for gold price, stock price, db backup source) handle one client (**publisher**)
-* no requirement for real-time data stream - SignalR not used 
+* no requirement for real-time data stream - reliable over responsive. Eg.: SignalR not used. 
 
 
 
