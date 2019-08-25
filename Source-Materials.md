@@ -35,5 +35,6 @@ https://farazdagi.com/2014/rest-and-long-running-jobs/
 https://docs.microsoft.com/pl-pl/aspnet/core/web-api/action-return-types?view=aspnetcore-2.2#iactionresult-type
 
 --------------------
-### Gold prices data source - 50 calls limit for external api provider?
+### Gold prices data source
 https://www.quandl.com/api/v3/datasets/WGC/GOLD_DAILY_AUD.json 
+(50 calls limit for external api provider?)
