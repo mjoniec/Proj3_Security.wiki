@@ -40,5 +40,5 @@ https://www.quandl.com/api/v3/datasets/WGC/GOLD_DAILY_AUD.json
 (50 calls limit for external api provider?)
 
 --------------------
-### Diagrams
+### Diagrams - C4 Model
 https://c4model.com/
