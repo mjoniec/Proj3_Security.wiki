@@ -33,7 +33,7 @@
 - fully async
 
 --------------------------------------------------------
-*ExternalGoldDataApiClient.Service*
+*Gold.ExternalApiClient.Service*
 - client of external API service
 - Service - .NET Core General Host
 - sends http request to external service, receives JSON response
