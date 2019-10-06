@@ -7,3 +7,8 @@
 * Event driven - "client wants data", services handle this event
 * multiple services (**subscribers**) for gold price, stock price, db backup source) handle one client (**publisher**)
 * no requirement for real-time data stream - reliable over responsive. Eg.: SignalR not used. 
+
+--------------------------------------------------------
+Alternatives to MQTT?
+* Azure service bus
+* stay with rest for every service - easier implementation and maintenance
