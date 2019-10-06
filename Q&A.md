@@ -5,9 +5,7 @@ What SOA provides?
 
 --------------------------------------------------------
 Why MQTT?
-* see ADR page
-
-
+* look at ADR page https://github.com/mjoniec/GoldBackend/wiki/ADR
 
 --------------------------------------------------------
 Why this MQTT? (.net core project with nuget dependencies)?
