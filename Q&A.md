@@ -14,11 +14,6 @@ Why this MQTT? (.net core project with nuget dependencies)?
 * having server implementation in solution (rather than 3rd party) gives more control on what functionality should be implemented, and on possible bugtracking through logging 
 
 --------------------------------------------------------
-Alternatives to MQTT?
-* Azure service bus
-* stay with rest for every service - easier implementation and maintenance
-
---------------------------------------------------------
 Why separate solutions for backend and frontend?
 * node dependency on host 
 * heavy number of packages for Angular
