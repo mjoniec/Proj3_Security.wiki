@@ -8,7 +8,13 @@ Why MQTT?
 * look at ADR page https://github.com/mjoniec/GoldBackend/wiki/ADR
 
 --------------------------------------------------------
-Why this MQTT? (.net core project with nuget dependencies)?
+Why .net core project as a MQTT server and not some 3rd party lib?
+* lighter (custom) service host type than core API for REST enforces
+* complete control over data flow through backend services
+* dependent upon my own service and not any 3rd party
+--------------------------------------------------------
+
+Why this MQTT nuget for server? 
 * hive not free
 * rabbit requires plugin and installation on host (erlang), has issues with QoS2 (duplicate messages)
 * having server implementation in solution (rather than 3rd party) gives more control on what functionality should be implemented, and on possible bugtracking through logging 
